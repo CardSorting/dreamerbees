@@ -1,0 +1,8 @@
+INFO 2025-08-29 14:33:39,303 autoreload 85740 8508727488 Watching for file changes with StatReloader
+INFO 2025-08-29 14:33:49,746 basehttp 85740 6129479680 "GET /api/health/ HTTP/1.1" 200 141
+INFO 2025-08-29 14:33:54,474 basehttp 85740 6129479680 "GET /api/product-types/ HTTP/1.1" 200 158
+INFO 2025-08-29 14:33:58,956 basehttp 85740 6129479680 "GET /api/images/ HTTP/1.1" 200 52
+INFO 2025-08-29 14:34:03,782 basehttp 85740 6129479680 "HEAD /admin/ HTTP/1.1" 302 0
+ERROR 2025-08-29 14:34:28,457 views 85740 6129479680 Image generation failed: User identification required
+ERROR 2025-08-29 14:34:28,457 log 85740 6129479680 Internal Server Error: /api/generate/
+ERROR 2025-08-29 14:34:28,458 basehttp 85740 6129479680 "POST /api/generate/ HTTP/1.1" 500 75
